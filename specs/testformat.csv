@@ -1,0 +1,4 @@
+column name,width,datatype
+id,5,INTEGER
+active,1,BOOLEAN
+name,10,TEXT
